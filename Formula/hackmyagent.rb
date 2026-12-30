@@ -1,8 +1,8 @@
 class Hackmyagent < Formula
   desc "Security scanner for AI agents: static, semantic and adversarial analysis"
   homepage "https://github.com/opena2a-org/hackmyagent"
-  url "https://registry.npmjs.org/hackmyagent/-/hackmyagent-0.33.2.tgz"
-  sha256 "45427bc8c28121ff64a2f3fffc6ae1313efef0ba75a47f8a79b7cc4ad42dd78c"
+  url "https://registry.npmjs.org/hackmyagent/-/hackmyagent-0.34.0.tgz"
+  sha256 "2dc8acd948287dfe7368276c0311dcb57e0edaacde282bc02569cf4391bfe5e4"
   license "Apache-2.0"
 
   depends_on "node"
